@@ -1,0 +1,8 @@
+# --- Web UI ---
+streamlit>=1.36.0
+
+# --- OpenAI API ---
+openai>=1.40.0
+
+# --- 環境変数管理（任意） ---
+python-dotenv>=1.0.1
